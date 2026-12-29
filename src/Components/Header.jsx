@@ -28,7 +28,7 @@ const Header = () => {
           <div className="d-flex">
             <div className="logo">
             <a href="/">
-            <img src="logo.png" alt="Logo" /> </a>
+            <img src="/logo.png" alt="Logo" /> </a>
                      
               
             </div>

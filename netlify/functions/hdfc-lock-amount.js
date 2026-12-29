@@ -19,11 +19,11 @@ if (!admin.apps.length) {
 }
 
 const AMOUNT_CATALOG = {
-  AMT_1:    1,
-  AMT_5:    5,
-  AMT_10:   10,
-  AMT_200:  200,
+  AMT_100:  100,
+  AMT_250:  250,
+  AMT_400:  400,
   AMT_500:  500,
+  AMT_750:  750,
   AMT_1000: 1000,
 };
 

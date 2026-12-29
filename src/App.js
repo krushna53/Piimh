@@ -23,7 +23,7 @@ function App() {
         <Route exact path='/programs' element={<Program />} />
         <Route exact path='/' element={<Home />} />
         <Route exact path='/contact' element={<Contact />} />
-        <Route exact path='/payment' element={<HdfcPaymentForm />} />
+        <Route exact path='/payment/:course?' element={<HdfcPaymentForm />} />
         <Route exact path='/payment-status' element={<PaymentStatus />} />
         <Route exact path='/order-status' element={<OrderStatusCheck />} />
       </Routes>
